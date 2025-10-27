@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0E2A22;
+  color: #f5f7f8;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+header h1 {
+  font-size: 26px;
+  margin: 0 0 6px 0;
+  line-height: 1.2;
+}
+.subhead { color: #e1efe9; margin: 4px 0 0 0; }
+.byline  { color: #c8ddd5; margin: 6px 0 16px 0; font-size: 14px; }
+
+.intro { margin: 16px 0; color: #f5f7f8; }
+
+.cards { margin: 0; }
+.card {
+  margin: 18px 0;
+}
+.card h2 { font-size: 18px; margin: 6px 0 8px 0; color: #ffffff; }
+.card p  { margin: 8px 0; line-height: 1.6; color: #f5f7f8; }
+
+.card .data {
+  padding: 0;
+  margin-top: 6px;
+  color: #FFD66E;
+}
+
+.icon-wrap {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.icon-img {
+  width: 92px;
+  height: 92px;
+}
+
+.icon--jobs    { background: #E2F3EA; }
+.icon--tax     { background: #FFF6E2; }
+.icon--invest  { background: #FBECEF; }
+.icon--stadium { background: #EAF0FA; }
+
+.bottomline {
+  margin: 20px 0;
+  color: #E63946;
+}
